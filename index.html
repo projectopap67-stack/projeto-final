@@ -3,14 +3,20 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Kianda</title>
+    <title>Kianda - O livro interativo</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-    <main class="livro">
+    <main class="livro" id="livro">
+
+        <section class="menu" id="tela-menu">
+            <h2>Menu das histórias</h2>
+            <p>(Em desenvolvimento)</p>
+            <a href="#" class="botao" id="btn-fechar">Fechar Livro</a>
+        </section>
 
         <section class="capa" id="tela-capa">
             <div class="capa__texto">
@@ -18,10 +24,13 @@
                 <h1 class="capa__titulo">Kianda</h1>
                 <p class="capa__sub">Histórias de Angola para descobrir, ouvir e sonhar.</p>
                 <a href="#" class="botao" id="btn-abrir">Abrir livro</a>   
-                <a href="#" class="capa__link" id="btn-capitulos">Ver capítulos</a>
+                <a href="#" class="botao-madeira" id="btn-capitulos">Ver capítulos</a>
             </div>
         </section>
     </main>
+
+    <div class="aviso-rodar">Rode o ecrã antes de ler o livro</div>
+
     <script src="js/app.js"></script>
 
 <body>
