@@ -4,34 +4,62 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Kianda - O livro interativo</title>
+    <!-- links para preparar a fonte -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <!--fonte fredoka(para as letras)-->
     <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-    <main class="livro" id="livro">
+    <!--      css find      js find-->
+    <main class="livro" id="livro"><!--conteúdo principal-->
 
-        <section class="menu" id="tela-menu">
-            <h2>Menu das histórias</h2>
-            <p>(Em desenvolvimento)</p>
-            <a href="#" class="botao" id="btn-fechar">Fechar Livro</a>
+        <section class="tela menu ativa" id="tela-menu"><!--bloco screen-->
+            <h2>Escolhe uma história</h2>
+            <div class="menu__lista" id="lista-historias"></div>
+            <a href="#" class="botao" id="btn-fechar">Fechar Livro</a><!--link same page botton#-->
+        </section>
+           <!--ecrã da pagina de uma história-->
+        <section class="tela pagina" id="tela-pagina">
+            <div class="pagina__arte" id="pagina-arte"></div>
+            <div class="pagina__conteudo">
+                <h3 id="pagina-titulo"></h3>
+                <p class="pagina__texto" id="pagina-texto"></p>
+                <div class="pagina__nav">
+                    <button class="botao" id="btn-anterior">Anterior</button>
+                    <span id="pagina-indicador"></span>
+                    <button class="botao" id="btn-proxima">Próxima</button>
+                </div>
+                <button class="botao-madeira" id="btn-menu">Menu</button>
+            </div>
         </section>
 
-        <section class="capa" id="tela-capa">
-            <div class="capa__texto">
+        <!--ecrã final-->
+        <section class="tela fim" id="tela-fim">
+            <h2>Fim da história ⭐</h2>
+            <div class="fim__botoes">
+                <button class="botao" id="btn-reler">Ler outra vez</button>
+                <button class="botao" id="btn-fim-menu">Menu</button>
+            </div>
+        </section>
+          <!--capa do livro-->
+        <section class="capa" id="tela-capa"><!--bloco da capa-->
+            <div class="capa__texto"><!--div box, agrup e pos-->
                 <p class="capa__etiqueta">Um livro interativo</p>
                 <h1 class="capa__titulo">Kianda</h1>
                 <p class="capa__sub">Histórias de Angola para descobrir, ouvir e sonhar.</p>
-                <a href="#" class="botao" id="btn-abrir">Abrir livro</a>   
-                <a href="#" class="botao-madeira" id="btn-capitulos">Ver capítulos</a>
+                <a href="#" class="botao" id="btn-abrir">Abrir livro</a> <!--ink botton-->
+                <a href="#" class="botao-madeira" id="btn-capitulos">Ver capítulos</a><!--link botton-->
             </div>
         </section>
     </main>
 
     <div class="aviso-rodar">Rode o ecrã antes de ler o livro</div>
 
+    <script src="js/dados.js"></script>
     <script src="js/app.js"></script>
+    
 
 <body>
 </html>
